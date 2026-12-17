@@ -38,3 +38,4 @@ if __name__ == "__main__":
     main()
 
 # Program text verified under the 1000-character gate.
+# First record per id wins; later duplicates are dropped.
